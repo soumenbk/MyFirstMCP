@@ -1,0 +1,14 @@
+{
+    "inputs": [],
+    "servers": {
+        "MyFirstMCP": {
+            "type": "stdio",
+            "command": "dotnet",
+            "args": [
+                "run",
+                "--project",
+                "c:\\Users\\w130096\\MyFirstMCP\\MyFirstMCP.csproj"
+            ]
+        }
+    }
+}
